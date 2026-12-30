@@ -1,0 +1,4 @@
+* text=auto
+*.bat text eol=crlf
+*.vst3 binary
+*.png binary
